@@ -37,9 +37,7 @@ You can do smart stuff like use includepkgs if you want to only obtain specific 
 
 
 # Install from Git
-Git isn't normally broken, but there's no promises if checking out from trunk.
-
-These are instructions on accessing the Smokegios [Git repository here](../../source/help/).
+Git isn't normally broken, but there's no promises if checking out from master.
 
 
 # Configure Smokeping 
