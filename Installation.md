@@ -17,8 +17,8 @@ Obviously Nagios & Smokeping are also required. ;-)
 
 Release Tarballs should be stable, open issues around any bugs found in them.
 
-1. [Download an appropriate release from here](../../downloads/).
-2. Unpack source
+1. Download an appropriate release from http://repos.jethrocarr.com/pub/jethrocarr/source/smokegios/
+2. Unpack source.
 3. Follow instructions in doc/README.
 
 
